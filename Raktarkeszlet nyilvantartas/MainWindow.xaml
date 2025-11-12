@@ -1,0 +1,36 @@
+﻿<Window x:Class="Raktarkeszlet_nyilvantartas.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Raktarkeszlet_nyilvantartas"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="400" Width="750">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Margin="10">
+            <TextBlock Text="Cikk neve:" VerticalAlignment="Center"/> 
+            <TextBox x:Name="txtTermek" Width="200" Margin="5,0,0,0"/>
+            <TextBlock Text="Egységár" VerticalAlignment="Center" Margin="10,0,0,0"/>
+            <TextBox x:Name="txtAr" Width="100" Margin="5,0,0,0"/>
+            <TextBlock Text="Mennyiség" VerticalAlignment="Center" Margin="10,0,0,0"/>
+            <TextBox x:Name="txtMennyiseg" Width="100" Margin="5,0,0,0"/>
+            <Button x:Name="btnHozzaad" Content="Hozzáad" Width="75" Margin="10,0,0,0" Click="btnHozzaad_Click"/>
+        </StackPanel>
+        
+            <ListBox x:Name="lstTermekek" Grid.Row="1" Margin="0,0,0,10" Height="300"/>
+        
+        <WrapPanel Grid.Row="2" HorizontalAlignment="Right" Margin="10">
+           <Button x:Name="btnTorol" Content="Töröl" Width="75" Margin="0,0,10,0" Click="btnTorol_Click"/>
+           <Button x:Name="btnMent" Content="Mentés" Width="75" Margin="0,0,10,0" Click="btnMent_Click"/>
+           <Button x:Name="btnBetoltes" Content="Betöltés" Width="75" Margin="0,0,10,0" Click="btnBetoltes_Click"/>
+            <Label Content="Összes termék darabszáma:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <Label x:Name="lblOsszDarab">0</Label>
+            
+        </WrapPanel>
+    </Grid>
+</Window>
